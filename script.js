@@ -9,7 +9,7 @@ const FALLBACK_MOVIES = [
         "duration": "2h 04m",
         "section": "trending",
         "description": "An unforgettable journey through space, mystery and the unknown, where one crew follows a signal beyond the edge of the map.",
-        "poster": "images/poster-01.svg",
+        "poster": "poster-01.svg",
         "trailer": "https://www.youtube.com/watch?v=R6MlUcmOul8",
         "credit": "Sample video: Tears of Steel by the Blender Foundation, licensed CC BY 3.0 (mango.blender.org)"
     },
@@ -22,7 +22,7 @@ const FALLBACK_MOVIES = [
         "duration": "3 seasons",
         "section": "trending",
         "description": "In a city that never sleeps, a courier discovers a hidden network that rewrites memories overnight.",
-        "poster": "images/poster-02.svg",
+        "poster": "poster-02.svg",
         "trailer": "https://www.youtube.com/watch?v=R6MlUcmOul8",
         "credit": "Sample video: Tears of Steel by the Blender Foundation, licensed CC BY 3.0 (mango.blender.org)"
     },
@@ -35,7 +35,7 @@ const FALLBACK_MOVIES = [
         "duration": "1h 52m",
         "section": "new",
         "description": "A lone engineer must repair a failing space station before its orbit decays and her crew runs out of air.",
-        "poster": "images/poster-03.svg",
+        "poster": "poster-03.svg",
         "trailer": "https://www.youtube.com/watch?v=TLkA0RELQ1g",
         "credit": "Sample video: Elephants Dream by the Blender Foundation, licensed CC BY 2.5 (orange.blender.org)"
     },
@@ -48,7 +48,7 @@ const FALLBACK_MOVIES = [
         "duration": "1h 58m",
         "section": "trending",
         "description": "A retired captain returns to the harbour to stop a smuggling crew from seizing the last working port.",
-        "poster": "images/poster-04.svg",
+        "poster": "poster-04.svg",
         "trailer": "https://www.youtube.com/watch?v=eRsGyueVLvQ",
         "credit": "Sample video: Sintel by the Blender Foundation, licensed CC BY 3.0 (durian.blender.org)"
     },
@@ -61,7 +61,7 @@ const FALLBACK_MOVIES = [
         "duration": "2h 06m",
         "section": "new",
         "description": "When the power fails across the city, one fire crew races to rescue strangers before sunrise.",
-        "poster": "images/poster-05.svg",
+        "poster": "poster-05.svg",
         "trailer": "https://www.youtube.com/watch?v=eRsGyueVLvQ",
         "credit": "Sample video: Sintel by the Blender Foundation, licensed CC BY 3.0 (durian.blender.org)"
     },
@@ -74,7 +74,7 @@ const FALLBACK_MOVIES = [
         "duration": "2 seasons",
         "section": "popular",
         "description": "Two siblings follow an old compass across deserts and glaciers in search of their missing grandfather.",
-        "poster": "images/poster-06.svg",
+        "poster": "poster-06.svg",
         "trailer": "https://www.youtube.com/watch?v=eRsGyueVLvQ",
         "credit": "Sample video: Sintel by the Blender Foundation, licensed CC BY 3.0 (durian.blender.org)"
     },
@@ -87,7 +87,7 @@ const FALLBACK_MOVIES = [
         "duration": "1h 41m",
         "section": "popular",
         "description": "A group of young rangers must cross a flooded jungle to deliver medicine to a remote village.",
-        "poster": "images/poster-07.svg",
+        "poster": "poster-07.svg",
         "trailer": "https://www.youtube.com/watch?v=YE7VzlLtp-4",
         "credit": "Sample video: Big Buck Bunny by the Blender Foundation, licensed CC BY 3.0 (peach.blender.org)"
     },
@@ -100,7 +100,7 @@ const FALLBACK_MOVIES = [
         "duration": "1h 49m",
         "section": "new",
         "description": "Climbers from three countries race a coming storm to reach the summit of an untouched peak.",
-        "poster": "images/poster-08.svg",
+        "poster": "poster-08.svg",
         "trailer": "https://www.youtube.com/watch?v=YE7VzlLtp-4",
         "credit": "Sample video: Big Buck Bunny by the Blender Foundation, licensed CC BY 3.0 (peach.blender.org)"
     },
@@ -113,7 +113,7 @@ const FALLBACK_MOVIES = [
         "duration": "1h 55m",
         "section": "popular",
         "description": "A widowed teacher returns to her village and slowly mends a family that stopped speaking years ago.",
-        "poster": "images/poster-09.svg",
+        "poster": "poster-09.svg",
         "trailer": "https://www.youtube.com/watch?v=YE7VzlLtp-4",
         "credit": "Sample video: Big Buck Bunny by the Blender Foundation, licensed CC BY 3.0 (peach.blender.org)"
     },
@@ -126,7 +126,7 @@ const FALLBACK_MOVIES = [
         "duration": "1h 47m",
         "section": "new",
         "description": "Old letters found in a mountain home lead a young woman to the story of her grandmother's journey.",
-        "poster": "images/poster-10.svg",
+        "poster": "poster-10.svg",
         "trailer": "https://www.youtube.com/watch?v=YE7VzlLtp-4",
         "credit": "Sample video: Big Buck Bunny by the Blender Foundation, licensed CC BY 3.0 (peach.blender.org)"
     },
@@ -139,7 +139,7 @@ const FALLBACK_MOVIES = [
         "duration": "2 seasons",
         "section": "trending",
         "description": "A night-shift radio host starts receiving broadcasts that describe crimes before they happen.",
-        "poster": "images/poster-11.svg",
+        "poster": "poster-11.svg",
         "trailer": "https://www.youtube.com/watch?v=TLkA0RELQ1g",
         "credit": "Sample video: Elephants Dream by the Blender Foundation, licensed CC BY 2.5 (orange.blender.org)"
     },
@@ -152,7 +152,7 @@ const FALLBACK_MOVIES = [
         "duration": "1h 53m",
         "section": "popular",
         "description": "A court interpreter realises the only witness she is translating for is telling a very different story.",
-        "poster": "images/poster-12.svg",
+        "poster": "poster-12.svg",
         "trailer": "https://www.youtube.com/watch?v=TLkA0RELQ1g",
         "credit": "Sample video: Elephants Dream by the Blender Foundation, licensed CC BY 2.5 (orange.blender.org)"
     },
@@ -165,7 +165,7 @@ const FALLBACK_MOVIES = [
         "duration": "52 min",
         "section": "popular",
         "description": "A visual journey through high mountain valleys, the people who live there and the wildlife that depends on them.",
-        "poster": "images/poster-13.svg",
+        "poster": "poster-13.svg",
         "trailer": "https://www.youtube.com/watch?v=eRsGyueVLvQ",
         "credit": "Sample video: Sintel by the Blender Foundation, licensed CC BY 3.0 (durian.blender.org)"
     },
@@ -178,7 +178,7 @@ const FALLBACK_MOVIES = [
         "duration": "58 min",
         "section": "trending",
         "description": "Scientists descend into the deep sea to film creatures that have never been seen on camera.",
-        "poster": "images/poster-14.svg",
+        "poster": "poster-14.svg",
         "trailer": "https://www.youtube.com/watch?v=YE7VzlLtp-4",
         "credit": "Sample video: Big Buck Bunny by the Blender Foundation, licensed CC BY 3.0 (peach.blender.org)"
     }
